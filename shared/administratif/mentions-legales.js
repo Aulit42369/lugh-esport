@@ -11,7 +11,6 @@ export function texteMentionsLegales({ nom = '' } = {}) {
     { titre: 'Contact', texte: `${CONTACT_EDITEUR} (y compris pour tes données personnelles).` },
     { titre: 'Hébergeur', texte: 'OVH SAS, 2 rue Kellermann, 59100 Roubaix, France. Téléphone : 1007. https://www.ovhcloud.com (serveur de l’éditeur situé à Beauharnois, Canada), adresse https://lugh.aulit42369.fr.' },
     { titre: 'Base de données', texte: 'Sur ce même serveur (MongoDB installé par l’éditeur) : aucun prestataire de base de données.' },
-    { titre: 'Ancienne adresse', texte: 'https://lugh-esport.onrender.com renvoie automatiquement vers https://lugh.aulit42369.fr (Render Services, Inc., États-Unis, ne fait plus que ce renvoi, sans base de données).' },
     { titre: 'Données personnelles', texte: 'Tout est expliqué dans « Données et confidentialité ».' },
     { titre: 'Jeux cités', texte: 'Les noms, logos et visuels des jeux appartiennent à leurs éditeurs. Lugh n’est ni approuvé ni sponsorisé par eux.' },
     { titre: 'Mise à jour', texte: MISE_A_JOUR_LEGALE },

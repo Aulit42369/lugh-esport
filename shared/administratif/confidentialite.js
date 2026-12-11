@@ -32,7 +32,6 @@ export function texteConfidentialite({ nom = '', contact = '' } = {}) {
       'Tout le monde, sur la vitrine publique : seulement si tu l’as choisi, et seulement ton pseudo, ton rôle, ton statut et ta photo.',
       'OVH SAS (hébergement du serveur de l’éditeur, qui fait tourner l’appli et sa base de données), qui ne fait que stocker.',
       'Cloudflare, Inc. (stockage R2) : la sauvegarde de chaque nuit, chiffrée sur l’ordinateur de l’éditeur avant l’envoi, donc illisible pour Cloudflare.',
-      'MongoDB, Inc. (MongoDB Atlas, Europe) : l’ancienne base, gardée en secours une à deux semaines après le déménagement du 05/11/2026, puis supprimée.',
       'Discord Inc. : si le salon de ton jeu est branché, Lugh y publie le planning, les annonces et les rappels, qui peuvent contenir ton pseudo ; si tu lies ton compte, le bot de l’équipe lit ton identifiant Discord pour te donner tes rôles.',
       'Riot Games : seulement si tu relies ton compte Riot.',
       'Anthropic (l’IA qui vérifie la méta des jeux) ne reçoit jamais rien sur toi.',
